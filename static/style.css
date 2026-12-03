@@ -1,0 +1,222 @@
+
+/* =================================
+   GENERAL WEBSITE STYLING
+================================= */
+
+body {
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+/* Main content spacing */
+
+.container {
+    padding-bottom: 25px;
+}
+
+
+/* =================================
+   STUDENTS PAGE STYLING
+================================= */
+
+.students-page {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+.students-page h1 {
+    color: #243247;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.students-page .page-description {
+    color: #777777;
+    font-size: 15px;
+}
+
+
+/* =================================
+   CARD DESIGN
+================================= */
+
+.students-page .card {
+    border: none;
+    border-radius: 12px;
+}
+
+.students-page .card-header {
+    padding: 15px 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+
+/* =================================
+   TABLE DESIGN
+================================= */
+
+.students-page .table {
+    margin-bottom: 0;
+}
+
+.students-page .table th {
+    background-color: #f1f4f8;
+    color: #344054;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.students-page .table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.students-page .table-responsive {
+    border-radius: 8px;
+}
+
+
+/* =================================
+   BUTTON DESIGN
+================================= */
+
+.students-page .btn {
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+
+/* =================================
+   SEARCH BOX DESIGN
+================================= */
+
+.students-page .form-control {
+    border-radius: 6px;
+}
+
+
+/* =================================
+   GENERAL BUTTON HOVER EFFECT
+================================= */
+
+.btn {
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+
+/* =================================
+   COURSES PAGE STYLING
+================================= */
+
+.courses-page {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+.courses-page h1 {
+    color: #243247;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.courses-page .page-description {
+    color: #777777;
+    font-size: 15px;
+}
+
+.courses-page .card {
+    border: none;
+    border-radius: 12px;
+}
+
+.courses-page .card-header {
+    padding: 15px 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+.courses-page .table {
+    margin-bottom: 0;
+}
+
+.courses-page .table th {
+    background-color: #f1f4f8;
+    color: #344054;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.courses-page .table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.courses-page .btn {
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.courses-page .form-control {
+    border-radius: 6px;
+}
+
+
+/* =================================
+   ENROLLMENTS PAGE STYLING
+================================= */
+
+.enrollments-page {
+    padding-top: 25px;
+    padding-bottom: 30px;
+}
+
+.enrollments-page h1 {
+    color: #243247;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.enrollments-page .page-description {
+    color: #777777;
+    font-size: 15px;
+}
+
+.enrollments-page .card {
+    border: none;
+    border-radius: 12px;
+}
+
+.enrollments-page .card-header {
+    padding: 15px 20px;
+    border-radius: 12px 12px 0 0;
+}
+
+.enrollments-page .table {
+    margin-bottom: 0;
+}
+
+.enrollments-page .table th {
+    background-color: #f1f4f8;
+    color: #344054;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.enrollments-page .table td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.enrollments-page .btn {
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.enrollments-page .form-control {
+    border-radius: 6px;
+}

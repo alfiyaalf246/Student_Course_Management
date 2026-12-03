@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Edit Student</h1>
+    <form method="POST">
+        <div class="mb-3">
+            <label class="form-label">Student Name</label>
+            <input type="text"
+                   name="name"
+                   class="form-control"
+                   value="{{ student.name }}"
+                   required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email"
+                   name="email"
+                   class="form-control"
+                   value="{{ student.email }}"
+                   required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Phone</label>
+            <input type="tel"
+                   name="phone"
+                   class="form-control"
+                   value="{{ student.phone }}"
+                   required>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Gender</label>
+            <select name="gender" class="form-select" required>
+                <option value="Male"
+                    {% if student.gender == 'Male' %}selected{% endif %}>
+                    Male
+                </option>
+                <option value="Female"
+                    {% if student.gender == 'Female' %}selected{% endif %}>
+                    Female
+                </option>
+                <option value="other"
+                    {% if student.gender == 'Other' %}selected{% endif %}>
+                    Other
+                </option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Date of Birth</label>
+            <input type="date"
+                   name="date_of_birth"
+                   class="form-control"
+                   value="{{ student.date_of_birth }}"
+                   required>
+        </div>
+        <button type="submit" class="btn btn-primary">
+            Update Student
+        </button>
+        <a href="/students" class="btn btn-secondary">
+            Cancel
+        </a>
+    </form>
+</div>
+{% endblock %}

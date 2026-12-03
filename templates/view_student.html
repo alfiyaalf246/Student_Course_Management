@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Student Details</h1>
+    <div class="card shadow">
+        <div class="card-body">
+            <h4 class="card-title mb-4">
+                {{ student.name }}
+            </h4>
+            <table class="table table-bordered">
+                <tr>
+                    <th>Student ID</th>
+                    <td>{{ student.students_id }}</td>
+                </tr>
+                <tr>
+                    <th>Student Name</th>
+                    <td>{{ student.name }}</td>
+                </tr>
+                <tr>
+                    <th>Email</th>
+                    <td>{{ student.email }}</td>
+                </tr>
+                <tr>
+                    <th>Phone Number</th>
+                    <td>{{ student.phone }}</td>
+                </tr>
+                <tr>
+                    <th>Gender</th>
+                    <td>{{ student.gender }}</td>
+                </tr>
+                <tr>
+                    <th>Date of Birth</th>
+                    <td>{{ student.date_of_birth }}</td>
+                </tr>
+            </table>
+            <a href="/students" class="btn btn-secondary">
+                Back to Students
+            </a>
+            <a href="{{ url_for('edit_student', students_id=student.students_id) }}"
+               class="btn btn-warning">
+               Edit Student
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,106 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <h1 class="mb-2">Add New Enrollment</h1>
+
+    <p class="text-muted">
+        Select a student and a course to create a new enrollment.
+    </p>
+
+    <div class="card shadow-sm mt-4">
+
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">Enrollment Details</h5>
+        </div>
+
+        <div class="card-body">
+
+            <form method="POST"
+                  action="{{ url_for('add_enrollment') }}">
+
+                <!-- Select Student -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Select Student
+                    </label>
+
+                    <select
+                        name="students_id"
+                        class="form-select"
+                        required
+                    >
+
+                        <option value="">
+                            Choose a student
+                        </option>
+
+                        {% for student in students %}
+
+                        <option value="{{ student.students_id }}">
+                            {{ student.name }}
+                        </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <!-- Select Course -->
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Select Course
+                    </label>
+
+                    <select
+                        name="course_id"
+                        class="form-select"
+                        required
+                    >
+
+                        <option value="">
+                            Choose a course
+                        </option>
+
+                        {% for course in courses %}
+
+                        <option value="{{ course.course_id }}">
+                            {{ course.course_name }}
+                        </option>
+
+                        {% endfor %}
+
+                    </select>
+
+                </div>
+
+
+                <!-- Buttons -->
+
+                <button type="submit" class="btn btn-primary">
+                    Save Enrollment
+                </button>
+
+                <a href="{{ url_for('enrollments') }}"
+                   class="btn btn-secondary">
+                    Cancel
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

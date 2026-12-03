@@ -1,0 +1,126 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <h2 class="mb-2">Dashboard</h2>
+
+    <p class="text-muted">
+        Welcome to the Student Course Management System.
+    </p>
+    <p class="text-muted mb-4">
+        Manage students, courses and enrollments from here.
+    </p>
+
+    <div class="row mt-4">
+
+        <!-- Total Students Card -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="card shadow-sm border-0 h-100">
+
+                <div class="card-body">
+
+                    <h5 class="card-title text-primary">
+                        Total Students
+                    </h5>
+
+                    <h2 class="fw-bold">
+                        {{ total_students }}
+                    </h2>
+
+                    <p class="text-muted mb-0">
+                        Registered Students
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Total Courses Card -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="card shadow-sm border-0 h-100">
+
+                <div class="card-body">
+
+                    <h5 class="card-title text-success">
+                        Total Courses
+                    </h5>
+
+                    <h2 class="fw-bold">
+                        {{ total_courses }}
+                    </h2>
+
+                    <p class="text-muted mb-0">
+                        Available Courses
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Total Enrollments Card -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="card shadow-sm border-0 h-100">
+
+                <div class="card-body">
+
+                    <h5 class="card-title text-warning">
+                        Total Enrollments
+                    </h5>
+
+                    <h2 class="fw-bold">
+                        {{ total_enrollments }}
+                    </h2>
+
+                    <p class="text-muted mb-0">
+                        Student Enrollments
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Active Enrollments Card -->
+        <div class="col-md-6 col-lg-3 mb-4">
+
+            <div class="card shadow-sm border-0 h-100">
+
+                <div class="card-body">
+
+                    <h5 class="card-title text-danger">
+                        Active Enrollments
+                    </h5>
+
+                    <h2 class="fw-bold">
+                        {{ active_enrollments }}
+                    </h2>
+
+                    <p class="text-muted mb-0">
+                        Currently Active
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
